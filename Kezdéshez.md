@@ -2,6 +2,8 @@ A projekt letöltéséhez és szerkesztéséhez szükséged lesz egy _Git kliens
 
 <details> 
   <summary>Git dióhéjban:</summary>
+   <p> <li>A1: JavaScript </li>
+<li>A1: JavaScript </li></p> 
 </details>
 
 <details> 
